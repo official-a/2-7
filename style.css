@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    text-decoration: none;
+    list-style: none;
+    color: inherit;
+    transition: 0.2s ease-in-out;
+}
+.container{
+    max-width: 90%;
+    margin: 0 auto;
+}
+nav{
+    background: rgba(40, 40, 41, 1);
+    padding: 15px 0;
+}
+nav .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: #fff;
+}
+li:hover{
+    color: orangered;
+}
+.showcase{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 114px;
+}
+h1{
+    max-width: 743px;
+    color: rgba(0, 0, 0, 1);
+    font-weight: 500;
+    font-size: 88px;
+    text-align: center;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    row-gap: 60px;
+    margin-bottom: 102px;
+}
+.card-content{
+    max-width: 393px;
+    width: 100%;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 393px;
+    width: 100%;
+}
+.card-title{
+    font-weight: 600;
+    font-size: 28px;
+    text-align: center;
+    padding: 30px 0 10px;
+}
+.card-description{
+    font-size: 14px;
+    color: rgba(0, 0, 0, 1);
+    text-align: center
+}
